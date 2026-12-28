@@ -1,0 +1,11 @@
+# Ignora todos os arquivos .log
+*.log
+
+# Ignora a pasta de testes
+tests/
+
+# Ignora arquivos .env
+.env
+
+# Permite um arquivo específico
+!important.log
